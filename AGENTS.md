@@ -90,3 +90,31 @@ A release is blocked until these are checked:
 ## Communication rule
 
 State what changed, what was checked, and what remains risky. Do not claim certainty beyond evidence.
+## From-scratch premium workflow requirement
+
+When creating a new website from zero, the agent must not jump straight into implementation. The required path is:
+
+1. Define the business goal, audience, offer, conversion action, constraints, and launch environment.
+2. Complete reference research with a matrix: patterns, proof structures, layout grammar, CTA strategy, accessibility risks, mobile risks, and do-not-copy notes.
+3. Choose a concrete design direction before coding. A direction must specify typography, color behavior, layout rhythm, motion, imagery, proof treatment, and what cheap patterns are banned.
+4. Build the component inventory before implementation. Every interactive element needs default, hover, focus-visible, active, disabled, loading, error, success, empty, long-content, mobile, and reduced-motion handling where applicable.
+5. Write page copy as a conversion system: headline, proof, objection handling, primary CTA, secondary CTA, microcopy, and form feedback.
+6. Implement mobile-first, then inspect 320, 390, 768, 1366, and 1920 widths with real browser screenshots.
+7. Run accessibility, console, overflow, route, form, and production smoke checks before claiming readiness.
+8. Score the result using the visual scoring rubric. Anything below release threshold is unfinished work, not a production-ready result.
+9. If the design feels cheap or broken, use the recovery protocols. Do not keep making small random CSS tweaks without diagnosing the root cause.
+10. Produce a handoff that lets a future agent continue without reading the entire conversation history.
+
+Use `docs/10-from-scratch-website-playbook.md` as the execution plan and `docs/20-requirements-coverage-map.md` as the proof that required future-agent knowledge is covered.
+
+## Claiming production readiness
+
+An agent may only say a website is production-ready when all of these are true:
+
+- The master checklist in `checklists/from-scratch-master-checklist.md` is complete.
+- The visual score is at or above the threshold in `docs/17-visual-scoring-examples.md`.
+- Mobile screenshots at 320 and 390 have no hidden text, horizontal overflow, clipped CTAs, or unreadable controls.
+- Primary buttons and links pass visible contrast checks in all states.
+- Forms have visible labels, useful errors, success states, keyboard operation, and verified API behavior where applicable.
+- Browser QA has no console errors, failed critical requests, broken primary routes, or accessibility blockers.
+- Public repo safety checks confirm there are no secrets, private URLs, credentials, local-only assumptions, or client-identifying private data.

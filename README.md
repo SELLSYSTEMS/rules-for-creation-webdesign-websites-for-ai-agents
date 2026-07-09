@@ -62,3 +62,45 @@ Premium website work is not decoration. It is a deliberate, tested, accessible, 
 ## License
 
 MIT. See `LICENSE`.
+## From-scratch premium website workflow
+
+If an agent starts with an empty project, it must use the v2 workflow in this order:
+
+1. Read `AGENTS.md` and accept the operating contract.
+2. Fill `templates/website-brief.md` and `templates/research-matrix.md` before writing UI code.
+3. Use `docs/10-from-scratch-website-playbook.md` as the master phase plan.
+4. Use `docs/11-research-matrix-and-reference-analysis.md` to study references without copying them.
+5. Pick one primary and one backup direction from `docs/12-premium-design-direction-library.md`.
+6. Build the component and state inventory with `docs/13-component-state-system.md` and `templates/component-state-inventory.md`.
+7. Select the correct page archetype from `docs/14-page-archetypes.md`.
+8. Write conversion copy with `docs/15-copywriting-and-conversion-rules.md`.
+9. Run the visual, responsive, accessibility, route, form, and production smoke checks from `docs/16-playwright-qa-recipes.md`.
+10. Score the result with `docs/17-visual-scoring-examples.md` and do not call it production-ready below the release threshold.
+11. If anything fails, follow `docs/18-failure-recovery-protocols.md` instead of patching randomly.
+12. Finish with `docs/19-agent-handoff-protocol.md` and `templates/agent-handoff.md`.
+
+The coverage map in `docs/20-requirements-coverage-map.md` proves where each required future-agent capability is implemented.
+
+## v2 documentation map
+
+Core from-scratch creation:
+
+- `docs/10-from-scratch-website-playbook.md` - phase-by-phase workflow from brief to launch.
+- `docs/11-research-matrix-and-reference-analysis.md` - competitor/reference analysis method.
+- `docs/12-premium-design-direction-library.md` - reusable high-taste visual directions.
+- `docs/13-component-state-system.md` - required component states and failure checks.
+- `docs/14-page-archetypes.md` - landing, portfolio, agency, SaaS, service, contact, and case-study structures.
+- `docs/15-copywriting-and-conversion-rules.md` - headline, proof, CTA, and anti-generic copy rules.
+- `docs/16-playwright-qa-recipes.md` - browser QA recipes for real rendered pages.
+- `docs/17-visual-scoring-examples.md` - what 1/5, 3/5, and 5/5 quality means.
+- `docs/18-failure-recovery-protocols.md` - recovery paths for cheap design, broken mobile, contrast, routes, forms, SSL, and context overflow.
+- `docs/19-agent-handoff-protocol.md` - compact continuation protocol for future agents.
+- `docs/20-requirements-coverage-map.md` - requirement-to-artifact evidence map.
+
+Operational assets:
+
+- `checklists/from-scratch-master-checklist.md` - master release gate for new websites.
+- `templates/research-matrix.md` - research capture template.
+- `templates/component-state-inventory.md` - component state inventory template.
+- `templates/agent-handoff.md` - continuation template for context-safe restarts.
+- `recipes/playwright/` - reusable Playwright examples for visual QA, axe accessibility, production smoke, and intake forms.

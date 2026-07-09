@@ -1,0 +1,12 @@
+{
+  "scripts": {
+    "qa:visual": "playwright test recipes/playwright/visual-qa.spec.ts",
+    "qa:a11y": "playwright test recipes/playwright/accessibility-axe.spec.ts",
+    "qa:smoke": "playwright test recipes/playwright/production-smoke.spec.ts",
+    "qa:intake": "playwright test recipes/playwright/form-intake.spec.ts"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "latest",
+    "@playwright/test": "latest"
+  }
+}

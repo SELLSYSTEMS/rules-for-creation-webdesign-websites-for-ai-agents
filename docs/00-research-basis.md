@@ -120,3 +120,14 @@ Agent implication:
 
 - Use screenshots for evidence, but inspect them with human judgment.
 - Keep baselines environment-specific and avoid false confidence.
+## Additional v2 references for from-scratch website creation
+
+Use these sources as stable baseline material when creating a new website from zero:
+
+- GOV.UK Service Manual and Design System: emphasizes user needs, clarity, accessibility, simple journeys, and evidence-based service quality.
+- W3C WAI Forms Tutorial: establishes form labels, instructions, validation, grouping, and accessible error handling.
+- MDN Accessibility and semantic HTML guidance: reinforces native controls, semantic structure, keyboard access, and accessible names.
+- Material Design layout guidance: useful for responsive layout grids, adaptive behavior, spacing systems, and component state thinking.
+- Playwright documentation for screenshots and assertions: supports repeatable viewport checks and visual regression workflows.
+
+These are not aesthetic references by themselves. They are guardrails. Premium design still requires a distinctive concept, strong art direction, precise typography, intentional spacing, original composition, and real proof structure.
