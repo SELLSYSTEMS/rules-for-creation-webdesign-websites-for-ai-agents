@@ -31,3 +31,15 @@
 - [ ] Images have appropriate alt text.
 - [ ] Automated accessibility scan has no unresolved critical issues.
 - [ ] Human accessibility review was performed.
+
+## State-aware additions
+
+- [ ] Repeat the checklist for query-selected, hash-targeted, expanded, error, and success states.
+- [ ] Check 320, 390, 768, 1366, and 1920 widths.
+- [ ] Assert critical heading line count or block height at each breakpoint.
+- [ ] Check text over gradients, images, transparency, and filters manually.
+- [ ] Treat serious or critical axe incomplete results as unresolved.
+- [ ] Assert exactly one skip link and verify its focused geometry is fully visible.
+- [ ] Reject aria-label on generic div or span without a valid role.
+- [ ] Reject tabindex added to non-interactive visual cards.
+- [ ] Keep responsive composition in CSS instead of inline-important script patches.
