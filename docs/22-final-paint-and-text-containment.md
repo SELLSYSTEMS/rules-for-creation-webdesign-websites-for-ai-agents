@@ -49,6 +49,28 @@ For every visible heading, eyebrow, badge, label, CTA, error, and selected-state
 - Test route-specific headings independently. Similar-looking headings can have different word lengths and geometry thresholds.
 - Fail on clipped glyphs, single-word overflow, accidental one-word orphan lines, or a heading wider than its intended reading column.
 
+## Final CSSOM and selector contract
+
+- Diagnose the browser's winning declaration, not the stylesheet rule that appears intended to win. Record the final selector, specificity, source order, media condition, computed value, opacity, text fill, blend mode, and inherited value before patching.
+- Sample computed styles after fonts, animations, observers, and late styles have settled. A source-code assertion does not prove the final paint.
+- Verify normal, hover, focus-visible, active, visited, selected, disabled, loading, success, and error states wherever they exist. A readable default state cannot approve an unreadable interaction state.
+- Treat gradients, images, transparency, filters, overlays, and blend modes as composite surfaces. If an automated contrast engine returns `incomplete`, the check remains open until direct pixel/computed analysis and human visual inspection resolve it.
+- Reject fixes that rely only on adding a later low-specificity declaration. Confirm that the corrected declaration is the winning CSSOM rule in the deployed page.
+
+## Generated-content and decoration contract
+
+- Include `::before`, `::after`, badges, absolute-positioned ornaments, masks, sticky layers, and transformed descendants in overlap and occlusion geometry.
+- Inspect generated `content`, display, position, inset, dimensions, transform, opacity, and stacking context at every release viewport. DOM-only scans miss pseudo-elements.
+- Decorative content must never occupy a heading, paragraph, label, CTA, form control, or required reading path. Remove a non-semantic ornament when it competes with copy; do not squeeze, clip, or shrink the copy to preserve decoration.
+- If decoration conveys required meaning, represent that meaning semantically and test it as content instead of hiding it in generated CSS.
+
+## Before-and-after acceptance contract
+
+- Capture the defect and the correction at the same route, query, hash, viewport, scroll position, state, focus state, motion setting, data fixture, and sticky-header condition.
+- Put matched images side by side and inspect them together. Unmatched screenshots are context, not proof of improvement.
+- Pair visual comparison with computed-style and DOM-geometry assertions. Screenshots can miss transient states; numeric checks can miss poor composition.
+- Record the exact output paths, tested matrix, failure count, skipped checks, and residual risks. Never translate `incomplete`, skipped, or untested coverage into a pass.
+
 ## Analytics and Ads preservation contract
 
 - Record the existing event names, form action, endpoint, consent behavior, data attributes, query parameters, hash, and success condition before editing UI code.
