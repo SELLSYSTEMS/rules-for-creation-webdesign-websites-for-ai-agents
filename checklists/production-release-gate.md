@@ -48,3 +48,16 @@ Do not mark a website production-ready until this gate is complete.
 - [ ] Ready.
 - [ ] Ready with accepted risks.
 - [ ] Blocked.
+
+## State, analytics, and infrastructure additions
+
+- [ ] State matrix includes default, query, hash, validation error, network error, success, and long-content states.
+- [ ] Forbidden class combinations are asserted.
+- [ ] Computed foreground, surface, focus, and CTA states are reviewed after the final cascade.
+- [ ] Serious or critical axe incomplete results are resolved.
+- [ ] Google tag loader, config, consent, attribution, and success-event observations match the pre-edit manifest.
+- [ ] gclid, gbraid, wbraid, and approved UTM fields survive the intended journey.
+- [ ] Conversion success is confirmed before an exactly-once success event.
+- [ ] Production endpoint is checked without creating an unintended lead.
+- [ ] No TLS, certificate, DNS, CDN, proxy, or web-server change is bundled with UI remediation.
+- [ ] Release evidence and context checkpoint are stored outside conversation history.

@@ -118,3 +118,18 @@ An agent may only say a website is production-ready when all of these are true:
 - Forms have visible labels, useful errors, success states, keyboard operation, and verified API behavior where applicable.
 - Browser QA has no console errors, failed critical requests, broken primary routes, or accessibility blockers.
 - Public repo safety checks confirm there are no secrets, private URLs, credentials, local-only assumptions, or client-identifying private data.
+
+## State-complete release contract
+
+Before approving a website or redesign, follow docs/21-state-cascade-and-analytics-release-contract.md and checklists/state-complete-release-checklist.md.
+
+Non-negotiable agent rules:
+
+- Treat a route and a rendered state as different test dimensions.
+- Test query, hash, error, success, long-content, keyboard, consent, and network states.
+- Give each component one visual owner and assert forbidden class combinations.
+- Test computed styles after the final cascade.
+- Preserve the analytics and advertising manifest before editing conversion UI.
+- Keep CSS responsible for responsive layout.
+- Do not mix UI changes with TLS, DNS, CDN, proxy, certificate, or web-server work.
+- Store raw evidence in files and checkpoint before context exhaustion.

@@ -104,3 +104,13 @@ Operational assets:
 - `templates/component-state-inventory.md` - component state inventory template.
 - `templates/agent-handoff.md` - continuation template for context-safe restarts.
 - `recipes/playwright/` - reusable Playwright examples for visual QA, axe accessibility, production smoke, and intake forms.
+
+## State-complete visual and tracking QA
+
+A default-route screenshot is not sufficient release evidence. The repository now includes a state, cascade, accessibility, analytics, and production-path contract:
+
+- docs/21-state-cascade-and-analytics-release-contract.md
+- checklists/state-complete-release-checklist.md
+- recipes/playwright/state-contract-regression.spec.ts
+
+The contract covers query and hash states, cascade ownership, contrast, keyboard semantics, responsive geometry, GA4 and Google Ads attribution preservation, safe production endpoint checks, infrastructure boundaries, and context-safe agent handoff.

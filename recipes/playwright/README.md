@@ -29,3 +29,7 @@ npx playwright test recipes/playwright/form-intake.spec.ts
 ```
 
 Adapt selectors to the target project. Do not treat passing automation as proof of visual excellence. Manual screenshot review and the scoring rubric are still required.
+
+## State contract regression
+
+state-contract-regression.spec.ts is the generic production-release baseline for route and state coverage. Copy it into the target project's Playwright suite, declare the state matrix, and add project-specific contracts without removing the generic accessibility, overflow, semantic, console, and tracking safeguards.
