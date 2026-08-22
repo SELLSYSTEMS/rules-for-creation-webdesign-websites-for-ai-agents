@@ -32,11 +32,12 @@ Do not jump straight to code. Use this sequence:
 1. Define the brief, audience, conversion goal, content inventory, constraints, and success criteria.
 2. Research the domain, competitors, accessibility constraints, and visual references.
 3. Define the design direction: positioning, mood, layout grammar, type system, color system, motion principles, and proof strategy.
-4. Build the system: tokens, components, breakpoints, states, and reusable patterns.
-5. Implement sections with mobile-first responsive behavior.
-6. Run visual QA across required viewports.
-7. Run accessibility, console, route, form, and production-path checks.
-8. Report remaining risks honestly.
+4. Lock internationalization, script/font coverage, RTL behavior, technical SEO, structured data, and asset provenance requirements.
+5. Build the system: tokens, components, breakpoints, states, and reusable patterns.
+6. Implement sections with mobile-first responsive behavior.
+7. Run visual QA across required viewports.
+8. Run accessibility, console, route, form, discoverability, and production-path checks.
+9. Report remaining risks honestly.
 
 ## Design quality rules
 
@@ -118,6 +119,21 @@ An agent may only say a website is production-ready when all of these are true:
 - Forms have visible labels, useful errors, success states, keyboard operation, and verified API behavior where applicable.
 - Browser QA has no console errors, failed critical requests, broken primary routes, or accessibility blockers.
 - Public repo safety checks confirm there are no secrets, private URLs, credentials, local-only assumptions, or client-identifying private data.
+- Required languages render with correct script coverage and directionality.
+- Search metadata, canonical behavior, structured data, and crawlable page meaning are verified where the project is public.
+- Generated and third-party assets have a recorded source, usage basis, dimensions, and optimization result.
+
+## Signature motion, internationalization, and discoverability
+
+Before approving a new public website, follow `docs/23-signature-motion-i18n-seo-and-asset-provenance.md`.
+
+- Choose one signature visual moment tied to the product or story. Do not assemble a trend-effects catalogue.
+- Respect `prefers-reduced-motion`; essential information and actions must remain available without animation.
+- Define supported languages, scripts, font fallbacks, directionality, and long-text behavior before implementation.
+- Keep important page meaning in semantic, crawlable HTML rather than images, canvas, or video alone.
+- Verify titles, descriptions, canonical URLs, robots behavior, social metadata, sitemap coverage where applicable, and valid structured data.
+- Treat `llms.txt` as optional supporting documentation, never as a substitute for crawlable content or established search controls.
+- Record provenance and rights for generated, licensed, commissioned, and supplied assets.
 
 ## State-complete release contract
 

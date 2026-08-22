@@ -37,7 +37,8 @@ An agent may not call a website "premium-ready" unless all of these are true:
 4. Use `docs/03-premium-webdesign-standard.md` before creating visuals.
 5. Use `checklists/design-approval-checklist.md` and `checklists/responsive-accessibility-checklist.md` before claiming quality.
 6. Use `checklists/production-release-gate.md` before release.
-7. Use `docs/08-context-budget-and-error-prevention.md` whenever the task is large.
+7. Use `docs/23-signature-motion-i18n-seo-and-asset-provenance.md` for modern motion, multilingual/RTL delivery, search and LLM discoverability, and visual-asset provenance.
+8. Use `docs/08-context-budget-and-error-prevention.md` whenever the task is large.
 
 ## Repository map
 
@@ -52,6 +53,7 @@ An agent may not call a website "premium-ready" unless all of these are true:
 - `docs/07-public-repo-safety.md`: public repository safety rules.
 - `docs/08-context-budget-and-error-prevention.md`: context, token, and tool-payload safety.
 - `docs/09-anti-patterns-and-failure-modes.md`: common mistakes and prevention.
+- `docs/23-signature-motion-i18n-seo-and-asset-provenance.md`: signature motion, reduced motion, localization/RTL, technical SEO, LLM-readable content, and asset provenance.
 - `checklists/`: pass/fail checklists for design, accessibility, release, and public safety.
 - `templates/`: reusable brief, plan, audit, and release report templates.
 
@@ -96,6 +98,7 @@ Core from-scratch creation:
 - `docs/18-failure-recovery-protocols.md` - recovery paths for cheap design, broken mobile, contrast, routes, forms, SSL, and context overflow.
 - `docs/19-agent-handoff-protocol.md` - compact continuation protocol for future agents.
 - `docs/20-requirements-coverage-map.md` - requirement-to-artifact evidence map.
+- `docs/23-signature-motion-i18n-seo-and-asset-provenance.md` - modern visual signature, multilingual and RTL contract, technical SEO, LLM-readable content, and asset provenance.
 
 Operational assets:
 

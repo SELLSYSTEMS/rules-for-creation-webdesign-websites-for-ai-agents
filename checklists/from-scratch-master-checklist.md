@@ -23,6 +23,8 @@ Use this checklist before claiming a new website is production-ready.
 - [ ] Typography, color, layout, motion, imagery, and proof rules are defined.
 - [ ] Forbidden generic patterns are listed.
 - [ ] The direction works on mobile, not only desktop.
+- [ ] One product-relevant signature visual moment is defined.
+- [ ] The signature moment has a no-motion or reduced-motion equivalent.
 
 ## Page and content
 
@@ -40,6 +42,14 @@ Use this checklist before claiming a new website is production-ready.
 - [ ] Cards handle long content.
 - [ ] Overlays, tabs, accordions, and disclosures are keyboard-usable where present.
 - [ ] Reduced-motion behavior is considered.
+
+## Language, script, and directionality
+
+- [ ] Supported languages and locale-routing behavior are documented.
+- [ ] Every required script renders with an intentional font fallback.
+- [ ] RTL layout is verified for every supported RTL language.
+- [ ] Navigation, headings, buttons, forms, and cards survive real long translated strings.
+- [ ] Locale switching preserves the intended route and user state.
 
 ## Responsive and visual QA
 
@@ -69,6 +79,25 @@ Use this checklist before claiming a new website is production-ready.
 - [ ] Console has no critical errors.
 - [ ] Critical requests do not fail.
 - [ ] Analytics and third-party scripts do not block core use.
+
+## Search and LLM-readable content
+
+- [ ] Every indexable route has a unique, factual title and meta description.
+- [ ] Canonical URLs, robots rules, and sitemap entries match the intended index surface.
+- [ ] Important meaning is present in semantic HTML and does not depend on images, canvas, or video.
+- [ ] Heading hierarchy, entity names, offers, authorship, proof, and update dates are clear where relevant.
+- [ ] Structured data is valid, visible-content-aligned, and uses the narrowest correct type.
+- [ ] Open Graph/social preview metadata is complete.
+- [ ] Authenticated, private, duplicate, parameter, and test routes are handled intentionally.
+- [ ] Optional `llms.txt` content, when present, matches public canonical content and makes no unsupported discovery promises.
+
+## Asset provenance and performance
+
+- [ ] Every supplied, generated, commissioned, or third-party asset has a recorded source and usage basis.
+- [ ] Generated-asset prompts/tool/model and human review outcome are recorded outside public secrets.
+- [ ] No asset contains unintended trademarks, invented proof, private data, or misleading UI states.
+- [ ] Raster assets have explicit dimensions, responsive sources where useful, modern formats, and compression checks.
+- [ ] Alt text or decorative treatment matches the asset's real information role.
 
 ## Public repo safety
 

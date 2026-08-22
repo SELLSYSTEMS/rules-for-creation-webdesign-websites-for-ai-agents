@@ -14,6 +14,7 @@ This file maps the requested future-agent capabilities to concrete repository ar
 | 8. Visual scoring examples | `docs/17-visual-scoring-examples.md` | Defines release threshold, auto-fail issues, and 1/5, 3/5, 5/5 examples across quality categories. | Implemented in v2 |
 | 9. Failure recovery protocols | `docs/18-failure-recovery-protocols.md` | Covers cheap design, broken mobile, contrast, forms, redirects/SSL, context limits, public safety, and flaky QA. | Implemented in v2 |
 | 10. Agent handoff protocol | `docs/19-agent-handoff-protocol.md`, `templates/agent-handoff.md` | Defines required handoff fields, exclusions, compact restart prompt, and handoff quality test. | Implemented in v2 |
+| 11. Signature motion, internationalization, discoverability, and asset provenance | `docs/23-signature-motion-i18n-seo-and-asset-provenance.md`, `templates/website-brief.md`, `checklists/from-scratch-master-checklist.md`, `checklists/production-release-gate.md` | Defines one-signature-moment discipline, reduced-motion equivalence, script/font/RTL release checks, technical SEO and semantic LLM-readable content, structured data, and media provenance. | Implemented in v3 |
 
 ## Maintenance rule
 

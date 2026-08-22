@@ -27,6 +27,8 @@ Do not mark a website production-ready until this gate is complete.
 - [ ] Contrast is acceptable.
 - [ ] Forms have labels and errors.
 - [ ] Reduced motion is respected.
+- [ ] Required language scripts and RTL layouts have been visually checked.
+- [ ] Long translated labels do not clip, overlap, or resize the layout unexpectedly.
 
 ## Technical checks
 
@@ -35,6 +37,10 @@ Do not mark a website production-ready until this gate is complete.
 - [ ] Form submission works or graceful error appears.
 - [ ] Production API path works if applicable.
 - [ ] Core Web Vitals risk is acceptable.
+- [ ] One signature visual moment works, stays within its motion/performance budget, and has a reduced-motion equivalent.
+- [ ] Titles, descriptions, canonical URLs, robots behavior, sitemap coverage, and social metadata match the intended public surface.
+- [ ] Structured data validates and agrees with visible content.
+- [ ] Important page meaning remains semantic and crawlable without executing decorative animation or playing media.
 
 ## Safety
 
@@ -42,6 +48,8 @@ Do not mark a website production-ready until this gate is complete.
 - [ ] Public repository safety checklist passes.
 - [ ] Deployment configuration changes were explicitly scoped.
 - [ ] Remaining risks are documented.
+- [ ] Asset provenance and usage rights are recorded for supplied, generated, and third-party media.
+- [ ] Generated media contains no invented proof, private data, or misleading product states.
 
 ## Decision
 
